@@ -9,3 +9,11 @@ node_modules/
 prototype/review/
 docs/review/
 
+# Job applications stay local. Publish only the guide and learning notes.
+/docs/*
+!/docs/README.md
+!/docs/learning/
+/docs/learning/*
+!/docs/learning/*.md
+.~lock.*#
+~$*.docx

@@ -8,7 +8,11 @@
 - `assets/`: 폰트 및 라이선스
 - `images/projects/`: 메인에서 사용하는 프로젝트 이미지 4개
 - `images/profiles/`, `images/avatars/`: 포트폴리오에 사용할 프로필 및 아바타 이미지
-- `docs/`: 백업에서 복원한 이력서·자기소개서·지원서 자료
+- `docs/`: [취업 문서 관리 안내](docs/README.md)와 학습 자료. 개인 지원서와 포트폴리오 문서는 로컬에서 관리합니다.
+
+## 개발 자료
+
+별도 React 연습 프로젝트는 `hwandroid/`에 있습니다. 공개 페이지는 루트의 HTML, CSS, JavaScript로 동작합니다.
 
 ## 프로토타입 작업
 
